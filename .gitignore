@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate*
+*.tfplan*
+*.tfvars*
+*.pem
+*.p8
+*.p12
+*.key
+*.log
+.env*
+credentials.json
+*.apk
+*.aab
+/bin/
+/terraform-provider-*
